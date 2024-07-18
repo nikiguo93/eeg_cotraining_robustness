@@ -316,7 +316,7 @@ optimizer_ft = Adam([
                 {'params': awl.parameters(), 'weight_decay': 0}
             ],lr=args.lr)
 
-MaxEpoch = 50
+MaxEpoch = 200
 min_loss = 50000
 best_model = None
 best_epoch = -1
