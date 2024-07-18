@@ -8,8 +8,8 @@ Code for co-training ResNet50 backbone model on human EEG to improve adversarial
 - scipy
 -foolbox 3.x
 # Repository structure
-• Model_training provides scripts for EEG co-training
-• Robustness_evaluation contains scripts for adversarial robustness evaluation.
-• Correlation_analysis contains scripts for measuring correlation between EEG prediction accracy and adversarial robustness gain.
+- Model_training provides scripts for EEG co-training
+- Robustness_evaluation contains scripts for adversarial robustness evaluation.
+- Correlation_analysis contains scripts for measuring correlation between EEG prediction accracy and adversarial robustness gain.
 # Image-EEG pairs
 - (A.T. Gifford, et.al) [A large and rich EEG dataset for modeling human visual object recognition](https://osf.io/3jk45/)
