@@ -6,7 +6,7 @@ Code for co-training ResNet50 backbone model on human EEG to improve adversarial
 - numpy
 - matplotlib
 - scipy
--foolbox 3.x
+- foolbox 3.x
 # Repository structure
 - Model_training provides scripts for EEG co-training
 - Robustness_evaluation contains scripts for adversarial robustness evaluation.
