@@ -1,5 +1,7 @@
 # EEG_cotraining
-Code for co-training ResNet50 backbone model on human EEG to improve adversarial robustness
+Code for co-training ResNet50 backbone model on human EEG to improve adversarial robustness. The paper is accepted by ECCV human inspired computer vision workshop 2024 and available at: [Limited but consistent gains in adversarial
+robustness by co-training object recognition
+models with human EEG](https://www.arxiv.org/pdf/2409.03646)
 # Dependencies (python 3.9)
 - torch
 - torchvision
